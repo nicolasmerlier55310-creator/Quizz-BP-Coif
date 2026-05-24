@@ -1,0 +1,25 @@
+{
+  "name": "Gestion BP COIFF - Nicolas MERLIER",
+  "short_name": "Gestion BP COIFF",
+  "description": "Quiz interactif BP Coiffure en gestion, installable sur iPhone et Android.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff0f6",
+  "theme_color": "#004475",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
